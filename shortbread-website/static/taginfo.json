@@ -28,6 +28,7 @@
     { "key": "aerialway", "value": "gondola" },
     { "key": "aerialway", "value": "goods" },
     { "key": "aerialway", "value": "j-bar" },
+    { "key": "aerialway", "value": "mixed_lift" },
     { "key": "aerialway", "value": "platter" },
     { "key": "aerialway", "value": "rope_tow" },
     { "key": "aerialway", "value": "t-bar" },
